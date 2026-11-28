@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Turn your notes into a LinkedIn post with Draftlift, a free browser-based writing studio.">
+<title>Draftlift — LinkedIn Post Studio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong>↗ Draftlift</strong><span>LinkedIn post studio</span></header>
+<main>
+<section class="intro">
+<h1>Turn notes into<br><em>your next post.</em></h1>
+<p>Choose an angle, add your own details, and edit a draft you can share on LinkedIn. Everything runs in your browser.</p>
+</section>
+<div class="workspace">
+<form id="brief">
+<div class="section-head"><h2>Writing brief</h2><button type="button" id="example">Try an example</button></div>
+<label for="topic">Topic or takeaway</label>
+<input id="topic" required maxlength="150" placeholder="e.g. What an MBA case study taught me about pricing">
+<label for="notes">Your notes</label>
+<textarea id="notes" required maxlength="2200" rows="6" placeholder="One point per line. Include the details you want in the post."></textarea>
+<div class="pair">
+<label for="format">Format<select id="format"><option value="story">Personal story</option><option value="lesson">Lessons learned</option><option value="launch">Project update</option></select></label>
+<label for="tone">Tone<select id="tone"><option value="direct">Direct</option><option value="warm">Warm</option><option value="reflective">Reflective</option></select></label>
+</div>
+<label for="question">Closing question <small>Optional</small></label>
+<input id="question" maxlength="200" placeholder="e.g. How do you test a pricing assumption?">
+<button class="primary" type="submit">Generate draft ↗</button>
+</form>
+<section class="editor">
+<div class="section-head"><h2>Post draft</h2><output id="count" for="draft">0 characters</output></div>
+<textarea id="draft" aria-label="Editable post draft" placeholder="Your draft appears here. You can also start writing directly."></textarea>
+<div class="actions"><button id="copy" disabled>Copy post</button><button id="download" disabled>Download .txt</button></div>
+<p id="status" role="status"></p>
+</section>
+</div>
+</main>
+</body>
+</html>
