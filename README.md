@@ -1,5 +1,7 @@
 # Draftlift
 
+[Project overview](https://itspsr.github.io/work/draftlift.html)
+
 Draftlift is a free, browser-based LinkedIn post drafting studio. It turns your notes into an editable post using local templates. It requires no account, API key, or installation.
 
 [Open the web demo](https://itspsr.github.io/draftlift/) · [Download the latest release](https://github.com/itspsr/draftlift/releases/latest)
